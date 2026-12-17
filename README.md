@@ -1,19 +1,19 @@
+<p>
 <picture>
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Threebodyfleet/threebodyfleet/main/assets/orbit-mobile.webp">
   <img src="https://raw.githubusercontent.com/Threebodyfleet/threebodyfleet/main/assets/orbit.webp" width="100%" alt="Threebodyfleet — Wear OS, Java, Python">
 </picture>
+</p>
 
 <a href="https://github.com/Threebodyfleet/WanYu"><img align="right" width="18%" src="https://raw.githubusercontent.com/Threebodyfleet/threebodyfleet/main/assets/wanyu.webp" alt="腕语表盘上的麦克风、打字和朗读入口"></a>
 
 ### 腕语　[WanYu](https://github.com/Threebodyfleet/WanYu)
 
-给 Galaxy Watch 写的 GPT 客户端。对着手表说中文就能问，点一下麦克风还能接着追问。
+我给 Galaxy Watch 写了个 GPT 客户端。抬手就能问一句「为什么白天也能看见月亮？」
 
-在圆屏上读长回答，手指一划，刚好挡住一行字。于是我给腕语加了表圈滚动，转一转就能往下读。
+手表屏幕本来就小，手指一划，刚好挡住要看的那行字。于是我加了个小功能，转一转表圈就能往下读。
 
 [安装说明](https://github.com/Threebodyfleet/WanYu#安装与更新)　·　[下载腕语](https://github.com/Threebodyfleet/WanYu/releases/latest)　·　[反馈问题](https://github.com/Threebodyfleet/WanYu/issues)
-
-<br clear="right">
 
 ---
 
@@ -21,12 +21,13 @@
 
 ### 环流　[Huanliu](https://github.com/Threebodyfleet/Huanliu-WearOS)
 
-一个在 Wear OS 上独立运行的代理客户端。导入自己的 Clash 配置，手机就可以离线了。
+一个独立运行在 Wear OS 上的代理客户端。导入自己的 Clash 配置，手表连上网就能用。
 
-在手表上翻一长串节点挺费劲。环流按名字记住收藏，订阅更新后，列表顺序变了也能把同名节点放回顶部。
+在手表上翻一长串节点挺费劲。给常用的加个星标，更新订阅后，只要名字没变就还在最上面。
 
 [图文指南](https://github.com/Threebodyfleet/Huanliu-WearOS/blob/main/docs/guide.md)　·　[下载环流](https://github.com/Threebodyfleet/Huanliu-WearOS/releases/latest)　·　[反馈问题](https://github.com/Threebodyfleet/Huanliu-WearOS/issues)
 
 <br clear="right">
 
 <p align="right"><sub><a href="https://github.com/Threebodyfleet/threebodyfleet/blob/main/README.en.md">English</a></sub></p>
+
